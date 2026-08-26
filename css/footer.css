@@ -1,0 +1,42 @@
+.footer {
+  background-color: #1e1823;
+}
+.footer-slogan {
+  font-weight: 500;
+  font-size: 28px;
+  line-height: 1.21;
+  letter-spacing: -0.03em;
+  color: #fff;
+}
+.footer-socials {
+  font-weight: 600;
+  color: #fff;
+}
+
+.contacts {
+  color: #fff;
+}
+.comtacts-list {
+}
+.contacts-item {
+}
+.contacts-link {
+  color: #fff;
+}
+.contacts-link:hover,
+.contacts-link:focus {
+  color: #fd9222;
+}
+
+.footer-menu {
+}
+.footer-menu-item {
+}
+.footer-menu-link {
+  font-weight: 500;
+  color: #fff;
+}
+.footer-menu-link:hover,
+.footer-menu-link:focus {
+  color: #fd9222;
+}

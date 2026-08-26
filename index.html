@@ -12,46 +12,59 @@
       content="simply chocolate, artisan chocolate, buy chocolate online, dark chocolate bars, milk chokolate, organic sweets, handmade confectionery, chocolate gift sets, gourmet chocolate, cocoa products"
     />
     <title>SimplyChocolate</title>
+    <!--Fonts-->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
     <link
       rel="shortcut icon"
       href="./images/icons/logo.svg"
       type="image/xml+svg"
+    />
+    <!--Normalize styles-->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/modern-normalize/3.0.1/modern-normalize.min.css"
     />
     <!--Custom styles-->
     <link rel="stylesheet" href="./css/main.css" />
   </head>
   <body>
     <!--This is header section-->
-    <header id="home">
-      <a href="./index.html">
-        SIMPLY CHOCOLATE
+    <header class="header" id="home">
+      <a class="logo" href="./index.html">
+        <i>SIMPLY </i>CHOCOLATE
         <img
+          class="logo-img"
           src="./images/icons/logo.svg"
           alt="Site logo"
           width="24"
           height="24"
       /></a>
-      <nav>
-        <ul>
+      <nav class="main-nav">
+        <ul class="main-nav-item">
           <li>
-            <a href="#home">Home</a>
+            <a class="main-nav-link" href="#home">Home</a>
           </li>
           <li>
-            <a href="#made">How it&#39;s made?</a>
+            <a class="main-nav-link" href="#made">How it&#39;s made?</a>
           </li>
           <li>
-            <a href="#reviews">Chocolate is loved</a>
+            <a class="main-nav-link" href="#reviews">Chocolate is loved</a>
           </li>
         </ul>
       </nav>
-      <ul>
-        <li>
-          <a
+      <ul class="socials">
+        <l class="socials-item">
+          <a class="socials-link"
             href="https://facebook.com"
             target="_blank"
             rel="noopener noreferrer"
           >
-            <img
+            <img class="socials-icon"
               src="./images/icons/facebook.svg"
               alt="Facebook icon"
               width="24"
@@ -59,13 +72,13 @@
             />
           </a>
         </li>
-        <li>
-          <a
+        <li class="socials-item">
+          <a class="socials-link"
             href="https://instagram.com"
             target="_blank"
             rel="noopener noreferrer"
           >
-            <img
+            <img class="socials-icon"
               src="./images/icons/instagram.svg"
               alt="Instagram icon"
               width="24"
@@ -73,13 +86,13 @@
             />
           </a>
         </li>
-        <li>
-          <a
+        <li class="socials-item">
+          <a class="socials-link"
             href="https://twitter.com"
             target="_blank"
             rel="noopener noreferrer"
           >
-            <img
+            <img class="socials-icon"
               src="./images/icons/twitter.svg"
               alt="Twitter icon"
               width="24"
@@ -92,16 +105,16 @@
     <!--This is main section-->
     <main>
       <!--Hero section-->
-      <section id="hero">
-        <h1>
+      <section class="hero" id="hero">
+        <h1 class="hero-title">
           Treat yourself or a loved one to our finest ingredients for a moment
           of pure delight!
         </h1>
-        <button type="button">Buy now</button>
-        <button type="button">How it&#39;s made</button>
-        <a href="#benefits">
+        <button class="btn btn-filled" type="button">Buy now</button>
+        <button class="btn btn-outlined primary" type="button">How it&#39;s made</button>
+        <a class="hero-link" href="#benefits">
           scroll down
-          <img
+          <img class="hero-link-icon"
             src="./images/icons/arrow-down.svg"
             alt="Arrow down"
             width="22"
@@ -109,21 +122,21 @@
         /></a>
       </section>
       <!-- Benefits section-->
-      <section id="benefits">
+      <section class="benefits" id="benefits">
         <h2>Our benefits</h2>
-        <ul>
-          <li>
-            <h3>Unsurpassed taste</h3>
-            <p>
+        <ul class="benefits-list">
+          <li class="benefits-item">
+            <h3 class="benefits-subtitle">Unsurpassed taste</h3>
+            <p class="benefits-description">
               Crafted with the finest quality cocoa beans and a dedication to
               perfection, each bite is a decadent experience that simply cannot
               be matched. Savor the richness and complexity of our Unsurpassed
               Taste and discover a new level of chocolate bliss.
             </p>
           </li>
-          <li>
-            <h3>Affordable price</h3>
-            <p>
+          <li class="benefits-item">
+            <h3 class="benefits-subtitle">Affordable price</h3>
+            <p class="benefits-description">
               Indulge in high-quality chocolate without breaking the bank with
               Simply Chocolate's selection of affordable treats. Enjoy
               mouth-watering truffles and velvety chocolate bars without
@@ -131,9 +144,9 @@
               affordable luxury today.
             </p>
           </li>
-          <li>
-            <h3>Own production</h3>
-            <p>
+          <li class="benefits-item">
+            <h3 class="benefits-subtitle">Own production</h3>
+            <p class="benefits-description">
               We take pride in our own production process, ensuring that every
               step is carefully crafted to perfection. From selecting the finest
               ingredients to handcrafting each piece, our attention to detail is
@@ -143,293 +156,293 @@
         </ul>
       </section>
       <!-- Ingredients section-->
-      <section id="ingredients">
-        <h2>Ingredients</h2>
-        <ul>
-          <li>
-            <img
+      <section class="ingrediens section"  id="ingredients">
+        <h2 class="ingrediens-title section-title">It all adds up to one exceptional <span class="accent">taste</span> sensation</h2>
+        <ul class="ingrediens-list">
+          <li class="ingrediens-item">
+            <img class="ingrediens-img"
               src="./images/Ingredients/img-1.png"
               alt="MILK CHOCOLATE"
               width="212"
               height="160"
             />
-            <h3>MILK CHOCOLATE</h3>
+            <h3 class="ingredients-caption">MILK CHOCOLATE</h3>
           </li>
-          <li>
-            <img
+          <li class="ingrediens-item">
+            <img class="ingrediens-img"
               src="./images/Ingredients/img-2.png"
               alt="MILK"
               width="212"
               height="160"
             />
-            <h3>MILK</h3>
+            <h3 class="ingredients-caption">MILK</h3>
           </li>
-          <li>
-            <img
+          <li class="ingrediens-item">
+            <img class="ingrediens-img"
               src="./images/Ingredients/img-3.png"
               alt="NUTS"
               width="212"
               height="160"
             />
-            <h3>NUTS</h3>
+            <h3 class="ingredients-caption">NUTS</h3>
           </li>
-          <li>
-            <img
+          <li class="ingrediens-item">
+            <img class="ingrediens-img"
               src="./images/Ingredients/img-4.png"
               alt="SEMI-SWEET CHOCOLATE"
               width="212"
               height="160"
             />
-            <h3>SEMI-SWEET CHOCOLATE</h3>
+            <h3 class="ingredients-caption">SEMI-SWEET CHOCOLATE</h3>
           </li>
-          <li>
-            <img
+          <li class="ingrediens-item">
+            <img class="ingrediens-img"
               src="./images/Ingredients/img-5.png"
               alt="CACAO"
               width="212"
               height="160"
             />
-            <h3>CACAO</h3>
+            <h3 class="ingredients-caption">CACAO</h3>
           </li>
-          <li>
-            <img
+          <li class="ingrediens-item">
+            <img class="ingrediens-img"
               src="./images/Ingredients/img-6.png"
               alt="RASPBERRY"
               width="212"
               height="160"
             />
-            <h3>RASPBERRY</h3>
+            <h3 class="ingredients-caption">RASPBERRY</h3>
           </li>
-          <li>
-            <img
+          <li class="ingrediens-item">
+            <img class="ingrediens-img"
               src="./images/Ingredients/img-7.png"
               alt="COCONUT OIL"
               width="212"
               height="160"
             />
-            <h3>COCONUT OIL</h3>
+            <h3 class="ingredients-caption">COCONUT OIL</h3>
           </li>
         </ul>
       </section>
       <!--Made section-->
-      <section id="made">
-        <h2>How it&#39;s made?</h2>
-        <img
+      <section class="made section" id="made">
+        <h2 class="made-title section-title">How it&#39;s <span class="accent">made</span>?</h2>
+        <img class="made-img"
           src="./images/Left Side.jpg"
           alt="Chocolate bar"
           width="600"
           height="400"
         />
-        <h3>
+        <h3 class="made-caption">
           Try our chocolates today and discover the perfect balance of flavor
         </h3>
-        <ol>
-          <li>
+        <ol class="made-list">
+          <li class="made-item">
             At the same time, prepare a water bath. Melt the butter on it.
           </li>
-          <li>
+          <li class="made-item">
             "Mix" the milk mixture and already liquid butter. Mix thoroughly
             with a silicone spatula so that the mass becomes uniform and silky.
           </li>
-          <li>Heat the mixture over low heat, letting it barely boil.</li>
+          <li class="made-item">Heat the mixture over low heat, letting it barely boil.</li>
           <li>
             Pour the chocolate into special containers (can be replaced with ice
             molds). Allow to cool and harden.
           </li>
-          <li>
+          <li class="made-item">
             Heat the milk in a saucepan without bringing it to a boil. Add sugar
             and cocoa powder.
           </li>
         </ol>
       </section>
       <!--Products section-->
-      <section id="products">
-        <h2>Our products</h2>
-        <ul>
-          <li>
-            <img
+      <section class="products-section section" id="products">
+        <h2 class="section-title products-title">Our <span class="accent">products</span></h2>
+        <ul class="products-list">
+          <li class="products-item">
+            <img class="products-img"
               src="./images/products/img-1.jpg"
               alt="Orange Dark chocolate"
               width="230"
               height="201"
             />
-            <h3>Orange</h3>
-            <p>Dark chocolate</p>
-            <p>45 UAH</p>
+            <h3 class="products-caption">Orange</h3>
+            <p class="poducts-type">Dark chocolate</p>
+            <p class="products-price">45 UAH</p>
           </li>
-          <li>
-            <img
+          <li class="products-item">
+            <img class="products-img"
               src="./images/products/img-2.jpg"
               alt="Apple & Cranberry Milk chocolate"
               width="230"
               height="201"
             />
-            <h3>Apple & Cranberry</h3>
-            <p>Milk chocolate</p>
-            <p>50 UAH</p>
+            <h3 class="products-caption">Apple & Cranberry</h3>
+            <p class="poducts-type">Milk chocolate</p>
+            <p class="products-price">50 UAH</p>
           </li>
-          <li>
-            <img
+          <li class="products-item">
+            <img class="products-img"
               src="./images/products/img-3.jpg"
               alt="Lime & Sea Salt Dark chocolate"
               width="230"
               height="201"
             />
-            <h3>Lime & Sea Salt</h3>
-            <p>Dark chocolate</p>
-            <p>66 UAH</p>
+            <h3 class="products-caption">Lime & Sea Salt</h3>
+            <p class="poducts-type">Dark chocolate</p>
+            <p class="products-price">66 UAH</p>
           </li>
-          <li>
-            <img
+          <li class="products-item">
+            <img class="products-img"
               src="./images/products/img-4.jpg"
               alt="Pineapple "
               width="230"
               height="201"
             />
-            <h3>Pineapple Dark chocolate</h3>
-            <p>Dark chocolate</p>
-            <p>54 UAH</p>
+            <h3 class="products-caption">Pineapple Dark chocolate</h3>
+            <p class="poducts-type">Dark chocolate</p>
+            <p class="products-price">54 UAH</p>
           </li>
-          <li>
-            <img
+          <li class="products-item">
+            <img class="products-img"
               src="./images/products/img-5.jpg"
               alt="Classic Milk chocolate"
               width="230"
               height="201"
             />
-            <h3>Classic</h3>
-            <p>Milk chocolate</p>
-            <p>45 UAH</p>
+            <h3 class="products-caption">Classic</h3>
+            <p class="poducts-type">Milk chocolate</p>
+            <p class="products-price">45 UAH</p>
           </li>
-          <li>
-            <img
+          <li class="products-item">
+            <img class="products-img"
               src="./images/products/img-6.jpg"
               alt="Honey Milk chocolate"
               width="230"
               height="201"
             />
-            <h3>Honey</h3>
-            <p>Milk chocolate</p>
-            <p>50 UAH</p>
+            <h3 class="products-caption">Honey</h3>
+            <p class="poducts-type">Milk chocolate</p>
+            <p class="products-price">50 UAH</p>
           </li>
-          <li>
-            <img
+          <li class="products-item">
+            <img class="products-img"
               src="./images/products/img-7.jpg"
               alt="Roasted Fruits Dark chocolate"
               width="230"
               height="201"
             />
-            <h3>Roasted Fruits</h3>
-            <p>Dark chocolate</p>
-            <p>66 UAH</p>
+            <h3 class="products-caption">Roasted Fruits</h3>
+            <p class="poducts-type">Dark chocolate</p>
+            <p class="products-price">66 UAH</p>
           </li>
-          <li>
-            <img
+          <li class="products-item">
+            <img class="products-img"
               src="./images/products/img-8.jpg"
               alt="Classic White chocolate"
               width="230"
               height="201"
             />
             <h3>Classic</h3>
-            <p>White chocolate</p>
-            <p>54 UAH</p>
+            <p class="poducts-type">White chocolate</p>
+            <p class="products-price">54 UAH</p>
           </li>
         </ul>
       </section>
       <!--Bestsellers section-->
-      <section id="bestsellers">
-        <h2>Top sellers</h2>
-        <ul>
-          <li>
-            <img
+      <section class="section best-section" id="bestsellers">
+        <h2 class="section-title best-title"><span class="accent">Top</span> sellers</h2>
+        <ul class="best-link">
+          <li class="best-item">
+            <img class="best-img"
               src="./images/best/Wrapper-1.jpg"
               alt="CHOCOLATE WITH NUTS"
               width="368"
               height="464"
             />
-            <h3>CHOCOLATE WITH NUTS</h3>
+            <h3 class="best-caption">CHOCOLATE WITH NUTS</h3>
           </li>
-          <li>
-            <img
+          <li class="best-item">
+            <img class="best-img"
               src="./images/best/Wrapper-2.jpg"
               alt="CHOCOLATE WITH FRUITS"
               width="368"
               height="464"
             />
-            <h3>CHOCOLATE WITH FRUITS</h3>
+            <h3 class="best-caption">CHOCOLATE WITH FRUITS</h3>
           </li>
-          <li>
-            <img
+          <li class="best-item">
+            <img class="best-img"
               src="./images/best/Wrapper-3.jpg"
               alt="DARK CHOCOLATE"
               width="368"
               height="464"
             />
-            <h3>DARK CHOCOLATE</h3>
+            <h3 class="best-caption">DARK CHOCOLATE</h3>
           </li>
         </ul>
       </section>
       <!--Reviews section-->
-      <section id="reviews">
-        <h2>Chocolate is loved</h2>
-        <ul>
-          <li>
-            <img
+      <section class="section reviews-section" id="reviews">
+        <h2 class="section-title reviews-title"><span class="accent">Chocolate</span> is loved</h2>
+        <ul class="revies-list">
+          <li class="reviews-item">
+            <img class="revies-img"
               src="./images/reviews/img-1.png"
               alt="Victoria Dobrzhanska"
               width="80"
               height="80"
             />
-            <h3>Victoria Dobrzhanska</h3>
-            <p>
+            <h3 class="reviews-caption">Victoria Dobrzhanska</h3>
+            <p class="reviews-decription">
               I love this chocolate bar. Perfect combination of light crispy
               wafer, covered in a thin layer chocolate.
             </p>
           </li>
-          <li>
-            <img
+          <li class="reviews-item">
+            <img class="revies-img"
               src="./images/reviews/img-2.png"
               alt="Nazar Babenko"
               width="80"
               height="80"
             />
-            <h3>Nazar Babenko</h3>
-            <p>
+            <h3 class="reviews-caption">Nazar Babenko</h3>
+            <p class="reviews-decription">
               This chocolate confection is a delight! A delight! The wafer is
               light and crisp, the hazelnut cream is smooth, and the chocolate
               is good.
             </p>
           </li>
-          <li>
-            <img
+          <li class="reviews-item">
+            <img class="revies-img"
               src="./images/reviews/img-3.png"
               alt="Olena Kampusch"
               width="80"
               height="80"
             />
-            <h3>Olena Kampusch</h3>
-            <p>
+            <h3 class="reviews-caption">Olena Kampusch</h3>
+            <p class="reviews-decription">
               Chocolate is a family favourite treat. Love the delicious smooth
               chocolate and the creaminess inside. The wafer is soft but
               crunchy.
             </p>
           </li>
         </ul>
-        <button type="button">Leave a review</button>
+        <button class=" btn btn-outlined secondary" type="button">Leave a review</button>
       </section>
     </main>
     <!--This is footer section-->
-    <footer id="footer">
-      <p>Chocolate a delicious cure for a bad day</p>
-      <p></p>
-      <ul>
-        <li>
-          <a
+    <footer class="footer" id="footer">
+      <p class="footer-slogan"><span class="accent">Chocolate</span> a delicious cure for a bad day</p>
+      <p class="footer-socials">Social networks</p>
+       <ul class="socials">
+        <l class="socials-item">
+          <a class="socials-link"
             href="https://facebook.com"
             target="_blank"
             rel="noopener noreferrer"
           >
-            <img
+            <img class="socials-icon"
               src="./images/icons/facebook.svg"
               alt="Facebook icon"
               width="24"
@@ -437,13 +450,13 @@
             />
           </a>
         </li>
-        <li>
-          <a
+        <li class="socials-item">
+          <a class="socials-link"
             href="https://instagram.com"
             target="_blank"
             rel="noopener noreferrer"
           >
-            <img
+            <img class="socials-icon"
               src="./images/icons/instagram.svg"
               alt="Instagram icon"
               width="24"
@@ -451,13 +464,13 @@
             />
           </a>
         </li>
-        <li>
-          <a
+        <li class="socials-item">
+          <a class="socials-link"
             href="https://twitter.com"
             target="_blank"
             rel="noopener noreferrer"
           >
-            <img
+            <img class="socials-icon"
               src="./images/icons/twitter.svg"
               alt="Twitter icon"
               width="24"
@@ -467,26 +480,28 @@
         </li>
       </ul>
       <address>
-        <p>Contact us</p>
-        <ul>
-          <li>
-            <a href="tel:+380684439426">+380 (68) 443-94-26</a>
+        <p class="contacts">Contact us</p>
+        <ul class="comtacts-list">
+          <li class="contacts-item">
+            <a class="contacts-link" href="tel:+380684439426">+380 (68) 443-94-26
+            </a>
           </li>
-          <li>
-            <a href="mailto:simplychoc@gmail.com">simplychoc@gmail.com</a>
+          <li class="contacts-item">
+            <a class="contacts-link" href="mailto:simplychoc@gmail.com">simplychoc@gmail.com
+            </a>
           </li>
         </ul>
-      </address>
-
-      <ul>
-        <li>
-          <a href="#home">Home</a>
+      </address class="contacts">
+    
+      <ul class="footer-menu">
+        <li class="footer-menu-item">
+          <a class="footer-menu-link" href="#home">Home</a>
         </li>
-        <li>
-          <a href="#made">How it&#39;s made?</a>
+        <li class="footer-menu-item">
+          <a class="footer-menu-link" href="#made">How it&#39;s made?</a>
         </li>
-        <li>
-          <a href="#reviews">Chocolate is loved</a>
+        <li class="footer-menu-item">
+          <a class="footer-menu-link" href="#reviews">Chocolate is loved</a>
         </li>
       </ul>
     </footer>
